@@ -1,0 +1,31 @@
+node_modules
+out
+.remotion
+*.mp4
+# A reference video the user asked agents to study is source material, not a render.
+!Topics/*/reference/**/*.mp4
+!Topics/Recreation/Hus hus reference/*.mp4
+*.mov
+.DS_Store
+__pycache__
+.venv/
+
+# Code-only snapshot: no binary media or generated output.
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.zip
+renders/
+review/
+.cache-sheets/
+out/
